@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoption form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="adoptme.js" defer></script>
+</head>
+<body>
+
+    <div class="form-box">
+        <h2 style="text-align: center;">Adoption Request Form</h2>
+
+        <form id="adoptionForm" onsubmit="return validateForm()">
+            <div class="form-group">
+                <label>Name :</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Firstname - Lastname">
+            </div>
+
+            <div class="form-group">
+                <label>Address :</label>
+                <input id="address" name="address" placeholder="House Address, Street, Province">
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number :</label>
+                <input type="text" id="phone" name="phone" placeholder="0XXXXXXXXX">
+            </div>
+
+            <div class="form-group">
+                <label>Housing :</label>
+                <select name="residence" id="housing">
+                    <option value="house">House</option>
+                    <option value="townhouse">Town House</option>
+                    <option value="condo">Condo-Apartment</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Domestication : </label>
+                <div class="radio-group">
+                    <input type="radio" id="indoor" name="style" value="indoor" id="domestication">
+                    <label style="display:inline; font-weight: normal;" for="indoor">Indoor</label><br>
+                    <input type="radio" id="outdoor" name="style" value="outdoor" id = "domestication">
+                    <label style="display:inline; font-weight: normal;" for="outdoor">Outdoor</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Current number of pets :</label>
+                <input type="number" id="pet_count" name="pet_count">
+            </div>
+
+            <div class="form-group">
+                <div class="checkbox-group">
+                    <input type="checkbox" id="agree" name="agree">
+                    <label style="display:inline; font-weight: normal; font-size: 13px;" for="agree">
+                        I accept the agreement that does not guarantee adoption.
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit">Submit</button>
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </form>
+    </div>
+
+</body>
+</html>

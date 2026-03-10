@@ -7,7 +7,7 @@ function validateForm() {
     const petcount = document.getElementById("pet_count").value;
     const agree = document.getElementById("agree").checked;
 
-    if (fullname === "" || phone === "" || petcount === "" || address === "" || housing === "" || domestication === "") {
+    if (fullname === "" || phone === "" || petcount === "" || address === "" || housing === "" || !domestication) {
         alert("Please fill all the information");
         return false;
     }

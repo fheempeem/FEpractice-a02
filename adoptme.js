@@ -12,12 +12,8 @@ function validateForm() {
         return false;
     }
 
-    if (petcount < 0) {
-        alert("Current number of pet must not less than 0");
-        return false;
-    }
-    if (petcount > 100) {
-        alert("Current number of pet must not exceed 100");
+    if (petcount < 0 || petcount > 100) {
+        alert("Current number of pet must between 0 and 100");
         return false;
     }
     if (!agree) {
